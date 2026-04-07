@@ -57,9 +57,7 @@ The preprint is available on arXiv: *(link to be added)*
 If you use this work, please cite:
 
 ```
-Miller, P. C. (2026). Acoustic Demonstration of Resonant State Memory: 
-A Macroscopic Analog for Quantum State Storage Principles. 
-arXiv preprint. arXiv:XXXX.XXXXX
+Miller, P.C. (2026). "Acoustic Demonstration of Resonant State Memory: A Macroscopic Analog for Quantum State Storage Principles." AiofEffect Research. Available at: aiofeffect.com/research
 ```
 
 ## Acknowledgments
